@@ -5,7 +5,7 @@ const items=[
  {icon:<Home size={28}/>,link:"https://subham.xyz"},
  {icon:<Github size={28}/>,link:"https://github.com/SubhaM-Giri4"},
  {icon:<Linkedin size={28}/>,link:"https://www.linkedin.com/in/subham-giri4/"},
- {icon:<FileDown size={28}/>,link:"https://drive.google.com/file/d/1OOKVUj0H-Y8z5Pxh1OmqN-fi-Nmsbaye/view?usp=drivesdk"},
+ {icon:<FileDown size={28}/>,link:"https://drive.google.com/file/d/1mGluarRleeDlHKAG1CIZ9n51sRQplmQC/view"},
 ];
 
 return(
